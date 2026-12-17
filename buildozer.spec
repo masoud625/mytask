@@ -34,3 +34,6 @@ android.accept_sdk_license = True
 log_level = 2
 
 warn_on_root = 1
+
+android.sdk = 35
+android.ndk = 28b
